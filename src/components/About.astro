@@ -2,7 +2,17 @@
 import { getTotalPosts } from "../providers/ghost";
 
 const totalPosts = await getTotalPosts();
-const yearsOfExperience = new Date().getFullYear() - 2022;
+const careerStart = new Date(2022, 10, 1);
+
+function fullYearsSince(start: Date): number {
+	const now = new Date();
+	const elapsedMonths =
+		(now.getFullYear() - start.getFullYear()) * 12 +
+		(now.getMonth() - start.getMonth());
+	return Math.floor(elapsedMonths / 12);
+}
+
+const yearsOfExperience = fullYearsSince(careerStart);
 
 interface Stat {
 	value: string;
