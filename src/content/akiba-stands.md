@@ -26,7 +26,7 @@ Puntos de dolor típicos de ese tipo de flujo:
 - **Pérdida de trazabilidad** del historial de cada postulante repartido entre mensajería, correo y notas sueltas.
 - **Verificación lenta de pagos** cruzando comprobantes contra planillas a mano.
 
-El recinto tiene **54 stands** y la ventana de venta es corta (el día que abre la inscripción se concentra la demanda). Es la primera edición operando con plataforma; el sistema está actualmente en producción recibiendo postulaciones.
+El recinto tiene **55 stands** y la ventana de venta es corta (el día que abre la inscripción se concentra la demanda). La edición 2026 fue la primera operando con plataforma, y el sistema se vuelve a usar en cada edición anual.
 
 Mi rol fue consultoría + decisiones de arquitectura + desarrollo backend completo. Diseño y desarrollo del frontend lo lleva mi compañera; backend y frontend viven en repos separados.
 
@@ -40,7 +40,7 @@ Mi rol fue consultoría + decisiones de arquitectura + desarrollo backend comple
 
 ## Outcomes
 
-- **Sistema en producción**, primera edición operando con plataforma.
+- **Sistema en producción**: la edición 2026 fue la primera operando con plataforma, y el sistema se usa en cada edición anual.
 - **Doble venta eliminada por construcción**: resuelto con locks pesimistas a nivel de fila en Postgres + una máquina de estado donde "vendido" es terminal.
 - **Trazabilidad completa**: cada correo transaccional, cada cambio de estado y cada pago manual queda registrado con el admin que lo confirmó y las notas asociadas, todo dentro del sistema.
 - **Cambio de modo de pago sin rediseño**: la separación de rieles y la transición de estado centralizada en un solo punto permiten alternar el modo activo sin reescribir lógica.
