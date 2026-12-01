@@ -6,7 +6,7 @@ summary: "App web para organizar tu backlog de videojuegos, con un ratio de punt
 tags: [TypeScript, Express, PostgreSQL, Angular, PWA, CapRover]
 color: "#8b5cf6"
 category: Personal
-year: "2026"
+year: "2025"
 github: https://github.com/etejedaw/completr-node-monorepo
 url: https://www.completr.app
 image: ../assets/completr.png
