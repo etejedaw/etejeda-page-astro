@@ -1,22 +1,24 @@
 ---
-updated: 2026-09-22
+updated: 2026-11-30
 ---
 
 ## Trabajo
 
-Este año entré a [Buk](https://www.buk.cl) como Software Engineer, en el área de Finanzas: hago backend serverless en Node y frontend en React.
+Estoy buscando mi próximo rol como Software Engineer, en backend o integraciones, de preferencia remoto o híbrido.
 
 ## Proyectos
 
-Estoy construyendo [Arqueo](https://github.com/etejedaw/arqueo-nestjs-express), una app de finanzas personales. Hoy llevo mis gastos en un Excel, pero quiero trazabilidad y poder verlos y editarlos desde el celular. Además divido algunos gastos con mi pareja, así que la idea es que los dos los tengamos ordenados en un mismo lugar. El backend ya está en marcha y el código es abierto bajo AGPL-3.0; cuando tenga listo el frontend, la sumo a proyectos.
+El [Sistema Contable](/projects/sistema-contable) acaba de salir a producción. Partió el año pasado como una demo y este año se convirtió en el sistema real de la oficina contable; ahora toca iterar con lo que el día a día vaya pidiendo.
 
-Mientras tanto, [Completr](/projects/completr) sigue en beta cerrada, abierta a invitaciones. Hace poco lo pasé a un monorepo con el frontend, el backend y la landing en un solo lugar. Para un proyecto pequeño y personal, que mantengo yo solo, me ha gustado bastante.
+Sigo construyendo [Arqueo](https://github.com/etejedaw/arqueo-nestjs-express), una app de finanzas personales. Hoy llevo mis gastos en un Excel, pero quiero trazabilidad y poder verlos y editarlos desde el celular. Además divido algunos gastos con mi pareja, así que la idea es que los dos los tengamos ordenados en un mismo lugar. El backend ya está en marcha y el código es abierto bajo AGPL-3.0; cuando tenga listo el frontend, la sumo a proyectos.
+
+Mientras tanto, [Completr](/projects/completr) sigue en beta cerrada, abierta a invitaciones. Lo tengo en un monorepo con el frontend, el backend y la landing en un solo lugar. Para un proyecto pequeño y personal, que mantengo yo solo, me ha gustado bastante.
 
 ## Aprendiendo
 
-Llevo meses programando con Claude Code, pero no conozco todas sus funciones, así que estoy tomando un curso para sacarle el máximo provecho a cada token. Recién voy empezando: por ahora, lo que más me ha servido es el /rewind.
+Sigo con el curso de Claude Code, aunque he avanzado más lento de lo que quería y todavía no lo termino. Por ahora, lo que más me ha servido es el /rewind.
 
-También empecé a leer _The Pragmatic Programmer_. Llevo poco, y hasta ahora lo siento bastante parecido a _The Clean Coder_, pero me está gustando harto.
+Con _The Pragmatic Programmer_ me pasa lo mismo: voy lento y aún no lo termino, pero me sigue gustando harto. Hasta ahora lo siento bastante parecido a _The Clean Coder_.
 
 ## Descubrimientos
 
@@ -26,4 +28,4 @@ Me acostumbré tanto a abrir todo con Cmd + Espacio que busqué lo mismo para Li
 
 ## Fuera del código
 
-Jugando Metal Gear Solid 2 en Steam, por primera vez. También empecé a ir al gimnasio: tres veces por semana.
+Jugando _The Legend of Zelda: A Link to the Past_. Sigo yendo al gimnasio tres veces por semana.
