@@ -25,7 +25,7 @@ interface Machine {
 	specs: [string, string][];
 }
 
-const updatedAt = new Date("2026-10-01");
+const updatedAt = new Date("2026-11-30");
 
 const groups: ToolGroup[] = [
 	{
@@ -47,7 +47,7 @@ const groups: ToolGroup[] = [
 					"https://www.zsh.org"
 				],
 				description:
-					"Ghostty en macOS y GNOME, Konsole en KDE, todas con zsh, Oh My Zsh y Powerlevel10k, junto a fzf, eza, bat y jq.",
+					"Ghostty en macOS y Konsole en KDE, las dos con zsh, Oh My Zsh y Powerlevel10k, junto a fzf, eza, bat y jq.",
 				foss: true
 			},
 			{
@@ -378,24 +378,6 @@ const machines: Machine[] = [
 			["OS", "macOS"],
 			["Modelo", "MacBook Air M4"]
 		]
-	},
-	{
-		host: "vivobook",
-		kind: "notebook",
-		role: "Notebook personal",
-		specs: [
-			["OS", "Fedora Workstation GNOME"],
-			["Modelo", "ASUS Vivobook S14 S406UA"]
-		]
-	},
-	{
-		host: "buk",
-		kind: "notebook",
-		role: "Notebook de trabajo",
-		specs: [
-			["OS", "macOS"],
-			["Modelo", 'MacBook Pro 16" M5 Pro']
-		]
 	}
 ];
 
@@ -446,9 +428,9 @@ const updatedLabel = updatedAt.toLocaleDateString("es-CL", {
 				<p class="lede">
 					Las herramientas, la infraestructura y los equipos con los
 					que trabajo y construyo mis proyectos. Uso software libre
-					siempre que puedo: GNU/Linux en mis servidores, mi
-					escritorio de trabajo y mi notebook, y licencias libres en
-					todo lo que publico.
+					siempre que puedo: GNU/Linux en mis servidores y mi
+					escritorio de trabajo, y licencias libres en todo lo que
+					publico.
 				</p>
 				<div class="foss-meter">
 					<div class="foss-track" aria-hidden="true">
@@ -845,7 +827,7 @@ const updatedLabel = updatedAt.toLocaleDateString("es-CL", {
 	}
 
 	.machine-server {
-		grid-column: span 6;
+		grid-column: span 4;
 	}
 
 	.machine-server .machine-specs {
