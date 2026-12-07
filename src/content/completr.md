@@ -1,9 +1,9 @@
 ---
 title: Completr
 short: C
-description: "Aplicación web para llevar tu biblioteca de videojuegos: qué estás jugando, qué terminaste, qué dejaste y qué viene después. Inspirada en Trakt pero enfocada en gaming, con un Ratio que cruza la nota de cada juego con lo que toma terminarlo, para elegir según el tiempo que tengas. Proyecto 100% personal, backend y frontend hechos íntegramente por mí, con el código abierto bajo AGPL-3.0. Hoy funciona con acceso por invitación."
+description: "App web para llevar tu biblioteca de videojuegos, con un Ratio que cruza la nota de cada juego con su duración para elegir según el tiempo que tengas. Proyecto personal de código abierto (AGPL-3.0)."
 summary: "App web para tu biblioteca de videojuegos, con un Ratio entre nota y duración para elegir según el tiempo que tengas. Código abierto bajo AGPL-3.0."
-tags: [TypeScript, Express, PostgreSQL, Angular, PWA, CapRover]
+tags: [TypeScript, Express, PostgreSQL, Angular, PWA]
 color: "#8b5cf6"
 category: Personal
 year: "2025"
@@ -37,12 +37,15 @@ Mezclarlos llevaría al problema típico del Excel: un campo «puntaje» del que
 
 **Datos externos sin saturar a nadie.** Un job completa puntajes y duraciones desde fuentes externas. Arranca bajo un advisory lock de PostgreSQL, así que dos inicios simultáneos no crean dos jobs; respeta el límite de 4 requests por segundo de IGDB con un turnero compartido; y distingue un fallo del juego (no encontrado) de un fallo de la fuente (rate limit, bloqueo): con el primero sigue, con el segundo se detiene.
 
-**Rewind anual con IA opcional.** Cada jugador genera el resumen de su año en juegos y lo comparte como imágenes para historias o como un enlace con vista previa. Un año cerrado se guarda tal como quedó y no se regenera con los datos de hoy. El resumen escrito con IA es opcional y no recibe datos que identifiquen al jugador.
+**Backend por bounded context.** Cada módulo (`games`, `game-shelf`, `lists`, `rewind`, `jobs`, etc.) tiene su router, controlador, servicio, modelos, validaciones y errores, y los módulos solo se cruzan a través del servicio del módulo dueño, nunca importando modelos ajenos. Toda la lógica de cálculo (Ratio, estadísticas, estado derivado) vive en el backend: cambiar la fórmula del Ratio no toca el frontend.
+
+**Errores en tres capas.** El servicio lanza errores de negocio sin saber de HTTP (`ServiceError → DomainError → HttpError`) Cada módulo traduce sus errores a HTTP con su propio mapper, y un middleware global responde en formato Problem Details (RFC 7807), así que sumar un módulo no toca código común.
 
 **Tags de comunidad calculados al leer.** Cuando al menos dos jugadores ponen el mismo tag a un juego, aparece en su ficha. El conteo sale de un `GROUP BY ... HAVING` en vez de un contador guardado, que habría que mantener en cada renombre, borrado o cuenta desactivada.
 
+**Rewind anual inmutable.** El resumen del año en juegos de cada jugador se guarda tal como quedó al cerrar el año y no se regenera con los datos de hoy. El resumen escrito con IA es opcional y no recibe datos que identifiquen al jugador.
+
 ## Outcomes
 
-- **En producción** en [completr.app](https://www.completr.app).
 - **Código abierto** bajo AGPL-3.0.
 - **Más de 130 notas de versión** publicadas desde abril de 2026: desarrollo continuo guiado por el feedback de quienes la usan.
